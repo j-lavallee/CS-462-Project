@@ -1457,9 +1457,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 822354208081306800, guid: e638c791cb68fcd4a91007073fd05f02, type: 3}
+      propertyPath: endText
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 822354208081306800, guid: e638c791cb68fcd4a91007073fd05f02, type: 3}
       propertyPath: endSound
       value: 
-      objectReference: {fileID: 8300000, guid: c4f3a8945d89ab14bbe853fc1a6fb8f3, type: 3}
+      objectReference: {fileID: 0}
+    - target: {fileID: 822354208081306800, guid: e638c791cb68fcd4a91007073fd05f02, type: 3}
+      propertyPath: endTitle
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6408572282103987880, guid: e638c791cb68fcd4a91007073fd05f02, type: 3}
       propertyPath: m_Name
       value: DemoFlow
@@ -2509,6 +2517,10 @@ PrefabInstance:
     - target: {fileID: 2268975603100189759, guid: 24f5a9d9f53e52b428de65c3357910c5, type: 3}
       propertyPath: waitingLines.Array.data[0].text
       value: Take your time! I'll be here when you're done.
+      objectReference: {fileID: 0}
+    - target: {fileID: 2268975603100189759, guid: 24f5a9d9f53e52b428de65c3357910c5, type: 3}
+      propertyPath: onReceiptFinished.m_PersistentCalls.m_Calls.Array.size
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2268975603100189759, guid: 24f5a9d9f53e52b428de65c3357910c5, type: 3}
       propertyPath: onIntroFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
