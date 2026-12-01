@@ -6349,7 +6349,7 @@ MonoBehaviour:
   branches:
   - label: Locked
     requires:
-    - TEAL_MET
+    - '!TEAL_MET'
     file: {fileID: 0}
     lines:
     - speaker: '*Thinking*'
