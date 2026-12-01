@@ -797,141 +797,6 @@ MonoBehaviour:
   slot: {fileID: 509022356}
   snapDistance: 80
   placed: 0
---- !u!1001 &230827727
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 3.55383
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -7.31
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 446044564535482167, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1475329830931429657, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_Name
-      value: NoticeBoard_Spot
-      objectReference: {fileID: 0}
-    - target: {fileID: 2275963064839103679, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: m_text
-      value: 'Hang Banner
-
-        E'
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: clue
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: type
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: searchedFlag
-      value: JOB1_BANNER_DONE
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lines.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: requires.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lockedLines.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: 'requires.Array.data[0]'
-      value: TEAL_MET
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lines.Array.data[0].text
-      value: There, the Story Hour banner is up!
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lines.Array.data[1].text
-      value: Oh! A puzzle piece was tucked behind a flyer! Weird. . . it's got writing
-        on it too. I'd better hold on to this.
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lines.Array.data[0].speaker
-      value: '*Thinking*'
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: setsOnFirstSearch.Array.size
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lockedLines.Array.data[0].text
-      value: . . . I should ask the Librarian about my clue first.
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: 'setsOnFirstSearch.Array.data[0]'
-      value: JOB1_BANNER_DONE
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: 'setsOnFirstSearch.Array.data[1]'
-      value: PIECE_1_REVEALED
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: 'setsOnFirstSearch.Array.data[2]'
-      value: PIECE_1_FOUND
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: 'setsOnFirstSearch.Array.data[3]'
-      value: PIECE_1_FOUND
-      objectReference: {fileID: 0}
-    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      propertyPath: lockedLines.Array.data[0].speaker
-      value: '*Thinking*'
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5252346703974047714, guid: e16bce84171832e45a02c038e842c326, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-  m_SourcePrefab: {fileID: 100100000, guid: e16bce84171832e45a02c038e842c326, type: 3}
 --- !u!1 &235299775 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f150b4c37a4c40047a9633b96429c219, type: 3}
@@ -6207,7 +6072,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1475329830931429657, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: m_Name
-      value: hang_banner
+      value: HangBanner_Spot
       objectReference: {fileID: 0}
     - target: {fileID: 1583587608624947885, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: m_Enabled
@@ -8001,6 +7866,15 @@ PrefabInstance:
     - target: {fileID: 3737267003633014396, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4178589638328646094, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_text
+      value: '[Tab]  Open/close menu
+
+        [WASD]  Move
+
+        [E]  Advance
+        dialogue'
       objectReference: {fileID: 0}
     - target: {fileID: 5959504981525516648, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
       propertyPath: m_LocalPosition.x
@@ -10921,7 +10795,6 @@ SceneRoots:
   - {fileID: 1521457197}
   - {fileID: 5762804501992364815}
   - {fileID: 945734848}
-  - {fileID: 230827727}
   - {fileID: 1905723544}
   - {fileID: 371253819}
   - {fileID: 1746013457}

@@ -19,7 +19,5 @@ MonoBehaviour:
     action: Look Around
   - key: E
     action: Interact/Advance Dialogue
-  - key: Space
-    action: Jump
   - key: Tab
     action: Open/Close Menu
