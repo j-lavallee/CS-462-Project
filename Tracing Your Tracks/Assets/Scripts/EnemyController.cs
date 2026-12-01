@@ -168,11 +168,14 @@ public class EnemyController : MonoBehaviour
 
     private bool HasClearPathToPlayer()
     {
-        var dirToPlayer = player.position - transform.position;
+        Vector3 eye = transform.position + Vector3.up * 1.5f;     
+        Vector3 target = player.position + Vector3.up * 1.0f;      
+        Vector3 dir = target - eye;
 
-        if (Physics.Raycast(transform.position, dirToPlayer.normalized, out RaycastHit hit, dirToPlayer.magnitude))
+        if (Physics.Raycast(eye, dir.normalized, out RaycastHit hit, dir.magnitude)) 
+                    
         {
-            return hit.transform == player;
+            return hit.transform.IsChildOf(player);
         }
 
         return true;
