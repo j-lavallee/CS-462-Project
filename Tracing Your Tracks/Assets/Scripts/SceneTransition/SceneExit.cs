@@ -56,7 +56,7 @@ public class SceneExit : MonoBehaviour
         if (canLeave && kb != null && kb.eKey.wasPressedThisFrame)
         {
             SpawnPoint.NextId = arriveAtSpawn;
-            SceneManager.LoadScene(sceneToLoad);
+            TransitionScene.Instance.LoadScene(sceneToLoad);
         }
     }
 }
