@@ -67,7 +67,7 @@ public class PauseMenu : MonoBehaviour
         Cursor.visible = true;
     }
 
-    void Resume()
+    public void Resume()
     {
         IsPaused = false;
         Time.timeScale = 1f;
