@@ -650,7 +650,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: lines.Array.size
-      value: 1
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: requires.Array.size
@@ -666,10 +666,49 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: lines.Array.data[0].text
-      value: '[placeholder text]'
+      value: Ooh! A history book on the town fountain! this has to be useful!
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[1].text
+      value: A page has been folded over, let's see...
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[2].text
+      value: 'The historical town fountain has been the pride of the town for decades.
+        . . put in place by Mayor Beagle. . . blah blah blah. . . '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[3].text
+      value: . . . a treasure trove gathered to serve the needs of the townsfolk.
+        . . thanks to many donations. . . blah blah blah
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[4].text
+      value: 'Everyone knows this stuff already! We get told about it in school all
+        the tie! Though maybe this is where the thieves got their inspiration from? '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[5].text
+      value: '. . . Stealing from the town is just rude! I''ll find them! '
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: lines.Array.data[0].speaker
+      value: Raccoon
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[1].speaker
+      value: '*Thinking*'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[3].speaker
+      value: '*Thinking*'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[4].speaker
+      value: '*Thinking*'
+      objectReference: {fileID: 0}
+    - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: lines.Array.data[5].speaker
       value: '*Thinking*'
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
@@ -6259,6 +6298,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4774159133347807575, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: interactRange
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6049584694736964700, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7628625501258460847, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
