@@ -6035,6 +6035,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 4195956424324673686, guid: 28bdddaacc0b1454dbdc7ca35f344f04, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4943536985402854813, guid: 28bdddaacc0b1454dbdc7ca35f344f04, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -10010,19 +10014,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3977393450568554043, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3977393450568554043, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3977393450568554043, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 3977393450568554043, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -30
       objectReference: {fileID: 0}
     - target: {fileID: 5107507821279987892, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_Name
@@ -10030,23 +10034,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5107507821279987892, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7686391593776185855, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7686391593776185855, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7686391593776185855, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 430
       objectReference: {fileID: 0}
     - target: {fileID: 7686391593776185855, guid: 48ccdfa3d70285a4fa68b21152651afb, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0
+      value: -35
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
