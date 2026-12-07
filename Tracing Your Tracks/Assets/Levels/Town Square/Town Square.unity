@@ -1078,6 +1078,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: TransitionCanvas
       objectReference: {fileID: 0}
+    - target: {fileID: 3193332683517085777, guid: b8079ba789883b04e8efdcc445937f09, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3871260832052395121, guid: b8079ba789883b04e8efdcc445937f09, type: 3}
       propertyPath: m_Pivot.x
       value: 0
