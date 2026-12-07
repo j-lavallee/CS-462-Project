@@ -478,6 +478,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3412280792562532231, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
       propertyPath: m_Name
       value: Persistent
@@ -551,18 +567,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 480216529901835074, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.6666667
-      objectReference: {fileID: 0}
-    - target: {fileID: 480216529901835074, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.4450001
-      objectReference: {fileID: 0}
-    - target: {fileID: 480216529901835074, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -4
-      objectReference: {fileID: 0}
     - target: {fileID: 720315139657297112, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.266
@@ -606,18 +610,6 @@ PrefabInstance:
     - target: {fileID: 1423569664129881774, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
       propertyPath: m_Name
       value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 3425796934257376157, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.6666667
-      objectReference: {fileID: 0}
-    - target: {fileID: 3425796934257376157, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.4450001
-      objectReference: {fileID: 0}
-    - target: {fileID: 3425796934257376157, guid: 53b9f3057df68cc438209edb5dec66f4, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -899,6 +891,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Clue_Wrapper_Spot
       objectReference: {fileID: 0}
+    - target: {fileID: 1475329830931429657, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1583587608624947885, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: clue
       value: 
@@ -942,6 +942,10 @@ PrefabInstance:
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: 'setsOnFirstSearch.Array.data[1]'
       value: STORE_PATH_UNLOCKED
+      objectReference: {fileID: 0}
+    - target: {fileID: 4774159133347807575, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: circle
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6049584694736964700, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: m_Enabled
@@ -1007,6 +1011,10 @@ PrefabInstance:
     - target: {fileID: 1475329830931429657, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: m_Name
       value: Fountain_Spot
+      objectReference: {fileID: 0}
+    - target: {fileID: 1475329830931429657, guid: e16bce84171832e45a02c038e842c326, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: clue
