@@ -2004,11 +2004,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 509022355}
   m_CullTransparentMesh: 1
---- !u!1 &516352775 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3989170781904484021, guid: e16bce84171832e45a02c038e842c326, type: 3}
-  m_PrefabInstance: {fileID: 960822231}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &518485924
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2493,11 +2488,6 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e866e48d579b8e44996cfbeaaf1b9d23, type: 3}
   m_PrefabInstance: {fileID: 557091429}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &585102443 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3989170781904484021, guid: e16bce84171832e45a02c038e842c326, type: 3}
-  m_PrefabInstance: {fileID: 1144526394}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &604790868 stripped
 GameObject:
@@ -3480,7 +3470,9 @@ MonoBehaviour:
     - JOB1_BANNER_DONE
     - JOB2_CUSHIONS_DONE
     - JOB3_SIGN_DONE
-    - CLUES_LIBRARY >= 3
+    - CLUE_Clue_HistoryBook
+    - CLUE_Clue_JigsawNote
+    - CLUE_Clue_PictureBook
     - '!READY_FOR_RETURN'
     sets:
     - READY_FOR_RETURN
@@ -3806,7 +3798,7 @@ PrefabInstance:
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 516352775}
+      objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
@@ -4628,7 +4620,7 @@ PrefabInstance:
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 585102443}
+      objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
@@ -6219,7 +6211,7 @@ PrefabInstance:
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 1520821530}
+      objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
@@ -6319,11 +6311,6 @@ PrefabInstance:
 --- !u!1 &1520821529 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5252346703974047714, guid: e16bce84171832e45a02c038e842c326, type: 3}
-  m_PrefabInstance: {fileID: 1520821528}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &1520821530 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3989170781904484021, guid: e16bce84171832e45a02c038e842c326, type: 3}
   m_PrefabInstance: {fileID: 1520821528}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &1520821531 stripped
@@ -7510,7 +7497,7 @@ PrefabInstance:
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
-      objectReference: {fileID: 1937400033}
+      objectReference: {fileID: 0}
     - target: {fileID: 2997701947782708253, guid: e16bce84171832e45a02c038e842c326, type: 3}
       propertyPath: onFirstSearch.m_PersistentCalls.m_Calls.Array.data[3].m_Target
       value: 
@@ -9092,11 +9079,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: e16bce84171832e45a02c038e842c326, type: 3}
---- !u!1 &1937400033 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3989170781904484021, guid: e16bce84171832e45a02c038e842c326, type: 3}
-  m_PrefabInstance: {fileID: 1683725257}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1979594941
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10595,6 +10577,7 @@ GameObject:
   - component: {fileID: 3429458064572948358}
   - component: {fileID: 2703325198152313739}
   - component: {fileID: 6992049630146358290}
+  - component: {fileID: 6992049630146358291}
   m_Layer: 0
   m_Name: Librarian
   m_TagString: Untagged
@@ -10626,13 +10609,14 @@ MonoBehaviour:
     onFinished:
       m_PersistentCalls:
         m_Calls: []
-  - label: Idle
-    requires: []
-    file: {fileID: 0}
-    lines:
-    - speaker: T
-      text: Good luck, detective! ...Quietly.
-    setsOnFinish: []
+  - label: SignSwap
+    requires:
+    - JOB3_UNLOCKED
+    - '!JOB3_SIGN_DONE'
+    file: {fileID: 4900000, guid: dc851bda4fa6cf14ab65397aff35713a, type: 3}
+    lines: []
+    setsOnFinish:
+    - JOB3_SIGN_DONE
     onFinished:
       m_PersistentCalls:
         m_Calls: []
@@ -10640,28 +10624,55 @@ MonoBehaviour:
     requires:
     - READY_FOR_RETURN
     - '!RETURN_CONVO_DONE'
-    file: {fileID: 0}
-    lines:
-    - speaker: T
-      text: 
+    file: {fileID: 4900000, guid: 36632d614ef2a4e4590e322cb6e76b9b, type: 3}
+    lines: []
     setsOnFinish:
     - RETURN_CONVO_DONE
     onFinished:
       m_PersistentCalls:
-        m_Calls: []
-  - label: SignSwap
-    requires:
-    - JOB3_UNLOCKED
-    - '!JOB3_SIGN_DONE'
+        m_Calls:
+        - m_Target: {fileID: 6992049630146358291}
+          m_TargetAssemblyTypeName: StoryPopupTrigger, Assembly-CSharp
+          m_MethodName: Play
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+  - label: Idle
+    requires: []
     file: {fileID: 0}
     lines:
     - speaker: T
-      text: '[sign swap placeholder]'
-    setsOnFinish:
-    - JOB3_SIGN_DONE
+      text: Good luck, detective! ...Quietly.
+    - speaker: '*Thinking*'
+      text: I should come back once I've checked everything.
+    setsOnFinish: []
     onFinished:
       m_PersistentCalls:
         m_Calls: []
+--- !u!114 &6992049630146358291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6992049630146358289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23cc2fd1237304d4b84ba0a82d888e22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoryPopupTrigger
+  title: Demo Complete!
+  body: 'Congratulations! You''ve completed the Demo for our game! Thank you so much
+    for playing! '
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &7068402407434239427
 GameObject:
   m_ObjectHideFlags: 0
