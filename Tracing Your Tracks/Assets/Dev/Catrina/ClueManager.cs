@@ -20,6 +20,10 @@ public class ClueManager : MonoBehaviour
         Instance = this;
         if (popupPanel != null) popupPanel.SetActive(false);
     }
+    void Update()
+    {
+        if (Instance == null) Instance = this;
+    }
 
     public void Collect(ClueData clue)
     {

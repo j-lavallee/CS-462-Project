@@ -161,6 +161,7 @@ public class DialogueManager : MonoBehaviour
 
     void Update()
     {
+        if (Instance == null) Instance = this;
         StarterAssets.PlayerFreeze.Frozen = IsBusy;
 
         if (!open || PauseMenu.IsPaused) return;

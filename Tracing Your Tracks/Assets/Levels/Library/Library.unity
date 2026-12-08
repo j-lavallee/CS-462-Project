@@ -3480,8 +3480,7 @@ MonoBehaviour:
       m_PersistentCalls:
         m_Calls: []
   - label: Arrival
-    requires:
-    - '!LIB_ENTERED'
+    requires: []
     sets:
     - LIB_ENTERED
     onFired:
@@ -7878,6 +7877,22 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 976657426389688874, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1629244809689270262, guid: 99b31e1b9ae3fa74184217f6187da329, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}

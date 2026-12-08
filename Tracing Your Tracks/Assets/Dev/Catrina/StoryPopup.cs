@@ -35,6 +35,7 @@ public class StoryPopup : MonoBehaviour
 
     void Update()
     {
+        if (Instance == null) Instance = this;
         if (!open || PauseMenu.IsPaused) return;
         var kb = Keyboard.current;
         if (kb != null && kb.eKey.wasPressedThisFrame && Time.frameCount != shownFrame)
