@@ -10577,6 +10577,7 @@ GameObject:
   - component: {fileID: 3429458064572948358}
   - component: {fileID: 2703325198152313739}
   - component: {fileID: 6992049630146358290}
+  - component: {fileID: 6992049630146358291}
   m_Layer: 0
   m_Name: Librarian
   m_TagString: Untagged
@@ -10612,10 +10613,8 @@ MonoBehaviour:
     requires:
     - JOB3_UNLOCKED
     - '!JOB3_SIGN_DONE'
-    file: {fileID: 0}
-    lines:
-    - speaker: T
-      text: '[sign swap placeholder]'
+    file: {fileID: 4900000, guid: dc851bda4fa6cf14ab65397aff35713a, type: 3}
+    lines: []
     setsOnFinish:
     - JOB3_SIGN_DONE
     onFinished:
@@ -10625,25 +10624,55 @@ MonoBehaviour:
     requires:
     - READY_FOR_RETURN
     - '!RETURN_CONVO_DONE'
-    file: {fileID: 0}
-    lines:
-    - speaker: T
-      text: 
+    file: {fileID: 4900000, guid: 36632d614ef2a4e4590e322cb6e76b9b, type: 3}
+    lines: []
     setsOnFinish:
     - RETURN_CONVO_DONE
     onFinished:
       m_PersistentCalls:
-        m_Calls: []
+        m_Calls:
+        - m_Target: {fileID: 6992049630146358291}
+          m_TargetAssemblyTypeName: StoryPopupTrigger, Assembly-CSharp
+          m_MethodName: Play
+          m_Mode: 1
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
   - label: Idle
     requires: []
     file: {fileID: 0}
     lines:
     - speaker: T
       text: Good luck, detective! ...Quietly.
+    - speaker: '*Thinking*'
+      text: I should come back once I've checked everything.
     setsOnFinish: []
     onFinished:
       m_PersistentCalls:
         m_Calls: []
+--- !u!114 &6992049630146358291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6992049630146358289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23cc2fd1237304d4b84ba0a82d888e22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StoryPopupTrigger
+  title: Demo Complete!
+  body: 'Congratulations! You''ve completed the Demo for our game! Thank you so much
+    for playing! '
+  onClosed:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &7068402407434239427
 GameObject:
   m_ObjectHideFlags: 0
